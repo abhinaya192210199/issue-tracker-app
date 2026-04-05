@@ -1,0 +1,20 @@
+<div class="container">
+  <h2>Track Your Issues</h2>
+
+  <div *ngFor="let i of issues" class="card">
+
+    <h3>{{ i.title }}</h3>
+    <p>{{ i.description }}</p>
+
+    <p><b>Category:</b> {{ i.category }}</p>
+
+    <p>
+      <b>Status:</b>
+      <span 
+        [style.color]="i.status === 'Resolved' ? 'green' : i.status === 'In Progress' ? 'orange' : 'red'">
+        {{ i.status }}
+      </span>
+    </p>
+
+  </div>
+</div>

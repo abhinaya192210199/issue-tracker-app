@@ -1,0 +1,15 @@
+<div class="container">
+  <h2>Submit Issue</h2>
+
+  <input [(ngModel)]="issue.title" placeholder="Title">
+
+  <textarea [(ngModel)]="issue.description" placeholder="Description"></textarea>
+
+  <select [(ngModel)]="issue.category">
+    <option>Academic</option>
+    <option>Hostel</option>
+    <option>Transport</option>
+  </select>
+
+  <button (click)="submit()">Submit</button>
+</div>
